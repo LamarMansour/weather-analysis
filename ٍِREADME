@@ -1,0 +1,25 @@
+# Global Weather Analysis
+
+## Objective
+Fetching and comparing real-time weather data across 5 major cities
+using OpenWeather API.
+
+## Cities Analyzed
+Riyadh, Dubai, London, Tokyo, New York
+
+## Key Findings
+-  Riyadh is the hottest city in July with 38°C
+-  New York has the highest humidity making it feel hotter than it is
+-  London is the coolest city with mild temperatures
+-  Riyadh and Dubai are hot but dry compared to New York
+
+## Tools Used
+Python | Pandas | Matplotlib | Seaborn | OpenWeather API
+
+## How It Works
+1. Fetch live weather data using OpenWeather API
+2. Store results in a Pandas DataFrame
+3. Visualize and compare using Seaborn
+
+## API Used
+[OpenWeather API](https://openweathermap.org/api)
